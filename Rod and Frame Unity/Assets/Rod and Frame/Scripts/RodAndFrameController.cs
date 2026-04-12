@@ -2,11 +2,13 @@
 using System;
 using System.Collections;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
     namespace RodAndFrame { 
         class RodAndFrameSetting {
 	    float rodAngle;
 	    float frameAngle;
+
 	    public RodAndFrameSetting(float rAngle, float fAngle)
 	    {
 		    rodAngle = rAngle;
@@ -44,6 +46,7 @@ using UnityEngine.SceneManagement;
         public GameObject Rod;
         public GameObject Frame;
         public GameObject head;
+        //public Text uiText;
 
         public TrialDictionary trialDictionary;
 
@@ -156,7 +159,8 @@ using UnityEngine.SceneManagement;
 
 		    yield return null;
 
-            Debug.Log("This is over");
+            Debug.Log("The task is over");
+            //uiText.text = "Thank you. You may now proceed to the next task.";
             //SceneManager.LoadScene("");
 
         }

@@ -1,0 +1,13 @@
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+s5_visual_field,0,0,0,0,0,-18,-20,359.601
+s5_visual_field,1,0,0,0,0,-18,20,359.601
+s5_visual_field,2,0,0,0,0,18,-20,357.5999
+s5_visual_field,3,0,0,0,0,18,20,1.600001
+s5_visual_field,0,1,0,0,0,-18,20,3.60105
+s5_visual_field,1,1,0,0,0,-18,-20,358.601
+s5_visual_field,2,1,0,0,0,18,-20,357.7999
+s5_visual_field,3,1,0,0,0,18,20,2.600044
+s5_visual_field,0,2,0,0,0,-18,20,4.601056
+s5_visual_field,1,2,0,0,0,18,-20,1.800038
+s5_visual_field,2,2,0,0,0,-18,-20,0.4010482
+s5_visual_field,3,2,0,0,0,18,20,0.6000016

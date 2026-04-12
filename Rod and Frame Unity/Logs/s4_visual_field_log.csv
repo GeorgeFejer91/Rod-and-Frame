@@ -1,0 +1,14 @@
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+s4_visual_field,0,0,0,0,0,18,20,2.200036
+s4_visual_field,1,0,0,0,0,-18,20,1.201049
+s4_visual_field,2,0,0,0,0,-18,-20,0.001050517
+s4_visual_field,3,0,0,0,0,18,-20,359.2
+s4_visual_field,0,1,0,0,0,18,20,0.8000647
+s4_visual_field,1,1,0,0,0,-18,20,0.4010485
+s4_visual_field,2,1,0,0,0,-18,-20,2.001093
+s4_visual_field,3,1,0,0,0,18,-20,1.200009
+s4_visual_field,0,2,0,0,0,18,-20,1.200044
+s4_visual_field,1,2,0,0,0,18,20,0.8000481
+s4_visual_field,2,2,0,0,0,-18,20,1.801049
+s4_visual_field,3,2,0,0,0,-18,-20,0.4010485

@@ -1,0 +1,16 @@
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+subject ID,trial,repetition,head x,head y,head z,rod origin,frame origin,selection
+T01,0,0,9.59961,358.6533,357.0009,18,20,4.000027
+T01,1,0,9.961273,358.4706,356.8244,-18,-20,2.80105
+T01,2,0,9.689339,358.2567,357.1198,18,-20,0.6000398
+T01,3,0,9.996482,358.1691,357.0764,-18,20,6.60106
+T01,0,1,9.766594,357.8845,357.1739,18,20,3.600055
+T01,1,1,9.811781,357.9054,357.2329,18,-20,1.600029
+T01,2,1,10.11967,357.9159,357.1158,-18,20,5.801039
+T01,3,1,9.653838,357.9834,356.863,-18,-20,1.400722
+T01,0,2,9.418061,357.8972,356.8442,-18,20,6.400936
+T01,1,2,9.335512,357.7886,356.92,18,-20,359
+T01,2,2,9.208838,357.7616,356.9976,18,20,2.200036
+T01,3,2,9.192801,357.7908,356.9926,-18,-20,2.00094
